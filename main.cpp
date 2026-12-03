@@ -29,16 +29,34 @@ void shift_right() {
     (void)shifted;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void cedar_beacon();
-extern "C" void prime_meadow();
+extern "C" void gentle_crescent();
+extern "C" void radiant_kite();
+extern "C" void vivid_grove();
 
 int main() {
     pick_max();
     integer_power();
     sum_pair();
     shift_right();
-    cedar_beacon();
-    prime_meadow();
+    count_multiples();
+    product_range();
+    gentle_crescent();
+    radiant_kite();
+    vivid_grove();
     return gentle_beacon();
 }
