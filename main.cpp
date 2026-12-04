@@ -43,10 +43,25 @@ void product_range() {
     (void)acc;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void gentle_crescent();
-extern "C" void radiant_kite();
-extern "C" void vivid_grove();
+extern "C" void bright_boulder();
+extern "C" void subtle_meadow();
 
 int main() {
     pick_max();
@@ -55,8 +70,9 @@ int main() {
     shift_right();
     count_multiples();
     product_range();
-    gentle_crescent();
-    radiant_kite();
-    vivid_grove();
+    count_bits();
+    power_of_two();
+    bright_boulder();
+    subtle_meadow();
     return gentle_beacon();
 }
